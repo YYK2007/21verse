@@ -4,6 +4,8 @@
 
 `21verse` contains selected Unity VR learning experiences from 21Verse.
 
+**[Explore the 21Verse website](https://yyk2007.github.io/21verse/)** — the original project archive, pitch and partner decks, and articles. The static website is maintained on the `gh-pages` branch.
+
 21Verse explores accessible, specialist-informed VR education and life-skills practice for learners with Down syndrome and other intellectual disabilities, with an initial focus on Arabic-speaking learning environments. The experiences in this repository translate focused educational goals into simple, repeatable VR activities with clear prompts, low visual noise, limited choices, and consistent interaction patterns.
 
 ## Experiences
