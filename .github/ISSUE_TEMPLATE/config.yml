@@ -1,5 +1,0 @@
-blank_issues_enabled: true
-contact_links:
-  - name: Security reports
-    url: https://github.com/YYK2007/21verse/blob/main/SECURITY.md
-    about: Report vulnerabilities or sensitive material through the security process.
